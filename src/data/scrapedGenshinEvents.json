@@ -8,18 +8,18 @@
     "game": "Genshin Impact"
   },
   {
-    "title": "Sacred Spirit Chronicle",
-    "start": "2026-11-04T02:00:00.000Z",
-    "end": "2026-12-13T19:59:00.000Z",
-    "image": "/images/genshin-impact/events/sacred-spirit-chronicle.png",
-    "description": "Event details coming soon.",
-    "game": "Genshin Impact"
-  },
-  {
     "title": "Chronicle of Polyphony",
     "start": "2026-11-04T02:00:00.000Z",
     "end": "2026-12-13T19:59:00.000Z",
     "image": "/images/genshin-impact/events/chronicle-of-polyphony.png",
+    "description": "Event details coming soon.",
+    "game": "Genshin Impact"
+  },
+  {
+    "title": "Sacred Spirit Chronicle",
+    "start": "2026-11-04T02:00:00.000Z",
+    "end": "2026-12-13T19:59:00.000Z",
+    "image": "/images/genshin-impact/events/sacred-spirit-chronicle.png",
     "description": "Event details coming soon.",
     "game": "Genshin Impact"
   },
@@ -32,18 +32,18 @@
     "game": "Genshin Impact"
   },
   {
-    "title": "Encounter: Interlude of the Long Journey",
-    "start": "2026-11-04T02:00:00.000Z",
-    "end": "2026-12-14T19:59:00.000Z",
-    "image": "/images/genshin-impact/events/encounter--interlude-of-the-long-journey.png",
-    "description": "Event details coming soon.",
-    "game": "Genshin Impact"
-  },
-  {
     "title": "Hour of Ruin",
     "start": "2026-11-04T02:00:00.000Z",
     "end": "2026-12-14T19:59:00.000Z",
     "image": "/images/genshin-impact/events/hour-of-ruin.png",
+    "description": "Event details coming soon.",
+    "game": "Genshin Impact"
+  },
+  {
+    "title": "Encounter: Interlude of the Long Journey",
+    "start": "2026-11-04T02:00:00.000Z",
+    "end": "2026-12-14T19:59:00.000Z",
+    "image": "/images/genshin-impact/events/encounter--interlude-of-the-long-journey.png",
     "description": "Event details coming soon.",
     "game": "Genshin Impact"
   },
@@ -132,6 +132,38 @@
     "start": "2026-12-07T02:00:00.000Z",
     "end": "2026-12-13T19:59:00.000Z",
     "image": "/images/genshin-impact/events/ley-line-overflow-2026-12-07.png",
+    "description": "Event details coming soon.",
+    "game": "Genshin Impact"
+  },
+  {
+    "title": "A Study in Divergence",
+    "start": "2026-12-18T02:00:00.000Z",
+    "end": "2026-12-27T19:59:00.000Z",
+    "image": "https://static.wikia.nocookie.net/gensin-impact/images/5/50/A_Study_in_Divergence.png",
+    "description": "Event details coming soon.",
+    "game": "Genshin Impact"
+  },
+  {
+    "title": "The Wind's Refrain, the Flower's Name",
+    "start": "2026-12-31T02:00:00.000Z",
+    "end": "2027-01-17T19:59:00.000Z",
+    "image": "",
+    "description": "Event details coming soon.",
+    "game": "Genshin Impact"
+  },
+  {
+    "title": "Strategic Planning: Insightful Inquiry",
+    "start": "2027-01-08T02:00:00.000Z",
+    "end": "2027-01-17T19:59:00.000Z",
+    "image": "/images/genshin-impact/events/strategic-planning--insightful-inquiry.png",
+    "description": "Event details coming soon.",
+    "game": "Genshin Impact"
+  },
+  {
+    "title": "Overflowing Favor 2027-01-18",
+    "start": "2027-01-18T02:00:00.000Z",
+    "end": "2027-01-24T19:59:00.000Z",
+    "image": "",
     "description": "Event details coming soon.",
     "game": "Genshin Impact"
   }
