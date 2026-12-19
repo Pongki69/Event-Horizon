@@ -4,7 +4,7 @@
     "start": "2026-12-22T19:59:00.000Z",
     "end": "2027-01-31T19:59:00.000Z",
     "image": "/images/honkai-star-rail/events/gift-of-odyssey-2026-12-23-2026-12-22.png",
-    "description": "Event details coming soon.",
+    "description": "Gift of Odyssey is a login Event in Version 4.8.",
     "game": "Honkai: Star Rail",
     "wikiUrl": ""
   },
@@ -13,16 +13,16 @@
     "start": "2026-12-13T19:59:00.000Z",
     "end": "2026-12-20T19:59:00.000Z",
     "image": "",
-    "description": "Event details coming soon.",
+    "description": "No details available for this event.",
     "game": "Honkai: Star Rail",
     "wikiUrl": ""
   },
   {
     "title": "Realm of the Strange 2026-12-10",
     "start": "2026-12-10T19:59:00.000Z",
-    "end": "2026-12-22T05:59:00.000Z",
+    "end": "2026-12-22T19:59:00.000Z",
     "image": "/images/honkai-star-rail/events/realm-of-the-strange-2026-12-11-2026-12-10.png",
-    "description": "Event details coming soon.",
+    "description": "During the event, successfully challenge Caverns of Corrosion to earn double rewards.",
     "game": "Honkai: Star Rail",
     "wikiUrl": ""
   },
@@ -93,7 +93,7 @@
     "title": "The Fluffy Movie: Overheated",
     "start": "2026-11-10T19:59:00.000Z",
     "end": "2026-12-22T19:59:00.000Z",
-    "image": "",
+    "image": "/images/honkai-star-rail/events/the-fluffy-movie-overheated-2026-11-10.png",
     "description": "Event details coming soon.",
     "game": "Honkai: Star Rail",
     "wikiUrl": ""
@@ -120,7 +120,7 @@
     "title": "Stellar Companions 2026-11-11",
     "start": "2026-11-10T19:59:00.000Z",
     "end": "2026-12-22T19:59:00.000Z",
-    "image": "",
+    "image": "/images/honkai-star-rail/events/stellar-companions-2026-11-11-2026-11-10.png",
     "description": "Event details coming soon.",
     "game": "Honkai: Star Rail",
     "wikiUrl": ""
@@ -147,7 +147,7 @@
     "title": "Affinitive Starveil",
     "start": "2026-11-10T19:59:00.000Z",
     "end": "2026-12-22T19:59:00.000Z",
-    "image": "",
+    "image": "/images/honkai-star-rail/events/affinitive-starveil-2026-11-10.png",
     "description": "Event details coming soon.",
     "game": "Honkai: Star Rail",
     "wikiUrl": ""
@@ -155,9 +155,9 @@
   {
     "title": "Magic Invitation",
     "start": "2026-11-10T19:59:00.000Z",
-    "end": "2026-12-22T19:59:00.000Z",
-    "image": "",
-    "description": "Event details coming soon.",
+    "end": "2026-12-22T21:59:00.000Z",
+    "image": "/images/honkai-star-rail/events/magic-invitation-2026-11-10.png",
+    "description": "Let the show begin! Aha brought a ton of great gifts! THEY sure have clout!",
     "game": "Honkai: Star Rail",
     "wikiUrl": ""
   },
