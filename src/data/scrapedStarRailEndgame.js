@@ -1,24 +1,24 @@
 // Auto-generated Star Rail endgame content
-// Generated on: 2026-12-14T03:04:07.445Z
+// Generated on: 2026-12-19T03:31:39.347Z
 // DO NOT EDIT MANUALLY - Run npm run scrape:starrail-endgame to update
 
 export const scrapedStarRailEndgame = [
   {
     "title": "Memory of Chaos",
-    "start": "2026-09-27T22:00:00.000Z",
-    "end": "2026-11-02T04:00:00.000Z",
+    "start": "2026-12-14T04:00:00.000Z",
+    "end": "2027-01-25T04:00:00.000Z",
     "game": "Honkai: Star Rail",
     "image": "/images/honkai-star-rail/events/memory-of-chaos.webp",
     "description": "Memory of Chaos is a recurring endgame challenge. Complete stages to earn Stellar Jades and other rewards.",
     "wikiUrl": "https://honkai-star-rail.fandom.com/wiki/Memory_of_Chaos"
   },
   {
-    "title": "Anomaly Arbitration",
-    "start": "2026-11-11T10:00:00.000Z",
-    "end": "2026-12-23T10:00:00.000Z",
+    "title": "Apocalyptic Shadow",
+    "start": "2026-11-16T04:00:00.000Z",
+    "end": "2026-12-28T03:59:59.000Z",
     "game": "Honkai: Star Rail",
-    "image": "/images/honkai-star-rail/events/anomaly-arbitration.webp",
-    "description": "Anomaly Arbitration is a recurring endgame challenge that resets every 6 weeks.",
-    "wikiUrl": "https://honkai-star-rail.fandom.com/wiki/Anomaly_Arbitration"
+    "image": "/images/honkai-star-rail/events/apocalyptic-shadow.png",
+    "description": "Apocalyptic Shadow is a game mode within the Treasures Lightward section of the Interastral Peace Guide. It is unlocked after completing Adventure Mission Grim Film of Finality, and can be accessed by speaking with Elegy.",
+    "wikiUrl": "https://honkai-star-rail.fandom.com/wiki/Apocalyptic_Shadow"
   }
 ];
