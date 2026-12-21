@@ -101,14 +101,6 @@ export const scrapedStarRailEvents = [
     game: 'Honkai: Star Rail',
   },
   {
-    title: 'Aptitude Showcase - Aeon ★ Aha, Acheron, Dan Heng • Imbibitor Lunae, Jing Yuan, Asta, Lynx, Yukong',
-    start: new Date('2026-12-01T19:59:00.000Z'),
-    end: new Date('2026-12-21T19:59:00.000Z'),
-    image: '/images/honkai-star-rail/events/aptitude-showcase---aeon-aha-acheron-dan-2026-12-0.png',
-    description: `Event details coming soon.`,
-    game: 'Honkai: Star Rail',
-  },
-  {
     title: 'Realm of the Strange 2026-12-10',
     start: new Date('2026-12-10T19:59:00.000Z'),
     end: new Date('2026-12-22T19:59:00.000Z'),
