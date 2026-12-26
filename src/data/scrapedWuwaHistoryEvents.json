@@ -1,10 +1,161 @@
 [
   {
+    "title": "Chord Cleansing",
+    "start": "2027-01-25T04:00:00.000Z",
+    "end": "2027-02-01T04:00:00.000Z",
+    "endNote": "",
+    "image": "/images/wuthering-waves/events/chord-cleansing.png",
+    "description": "Chord Cleansing is a recurring event that provides double echo drops from tacet fields in Wuthering Waves. See how to play, how to unlock Chord Cleansing, event schedule, best Tacet Field, and all available rewards here!",
+    "game": "Wuthering Waves",
+    "wikiUrl": ""
+  },
+  {
+    "title": "Beyond the Waves",
+    "start": "2027-01-21T04:00:00.000Z",
+    "end": "2027-02-01T04:00:00.000Z",
+    "endNote": "",
+    "image": "/images/wuthering-waves/events/beyond-the-waves.png",
+    "description": "Beyond the Waves is a lottery event in Wuthering Waves 4.0. See how to unlock Beyond the Waves: Sierra Buffalo, how to play it, its event schedule, and all available rewards here!",
+    "game": "Wuthering Waves",
+    "wikiUrl": ""
+  },
+  {
+    "title": "Sync Simulation",
+    "start": "2027-01-14T04:00:00.000Z",
+    "end": "2027-02-01T04:00:00.000Z",
+    "endNote": "",
+    "image": "/images/wuthering-waves/events/sync-simulation.co",
+    "description": "Sync Simulation is an event in Wuthering Waves 4.0. See how to play, how to unlock Sync Simulation, event schedule, and all available rewards here!",
+    "game": "Wuthering Waves",
+    "wikiUrl": ""
+  },
+  {
+    "title": "Dream in the Shell",
+    "start": "2027-01-14T04:00:00.000Z",
+    "end": "2027-02-01T04:00:00.000Z",
+    "endNote": "",
+    "image": "/images/wuthering-waves/events/dream-in-the-shell.co",
+    "description": "Dream in the Shell is an event in Wuthering Waves 4.0. See how to play, how to unlock Dream in the Shell, event schedule, and all available rewards here!",
+    "game": "Wuthering Waves",
+    "wikiUrl": ""
+  },
+  {
+    "title": "Bountiful Crescendo",
+    "start": "2027-01-07T04:00:00.000Z",
+    "end": "2027-01-14T04:00:00.000Z",
+    "endNote": "",
+    "image": "/images/wuthering-waves/events/bountiful-crescendo.png",
+    "description": "Bountiful Crescendo is an event in Wuthering Waves 3.8. See how to play, how to unlock Bountiful Crescendo, event schedule, and all available rewards here!",
+    "game": "Wuthering Waves",
+    "wikiUrl": ""
+  },
+  {
+    "title": "Traces of the Past",
+    "start": "2026-12-31T04:00:00.000Z",
+    "end": "2027-01-14T04:00:00.000Z",
+    "endNote": "",
+    "image": "/images/wuthering-waves/events/traces-of-the-past.co",
+    "description": "Traces of the Past is an event in Wuthering Waves 4.0. See how to play, how to unlock Traces of the Past, event schedule, and all available rewards here!",
+    "game": "Wuthering Waves",
+    "wikiUrl": ""
+  },
+  {
+    "title": "Ascendant Aces",
+    "start": "2026-12-22T04:00:00.000Z",
+    "end": "2027-02-01T04:00:00.000Z",
+    "endNote": "",
+    "image": "/images/wuthering-waves/events/ascendant-aces.co",
+    "description": "Ascendant Aces is a continuous event in Wuthering Waves. See how to play, how to unlock Ascendant Aces, event schedule, and all available rewards here!",
+    "game": "Wuthering Waves",
+    "wikiUrl": ""
+  },
+  {
+    "title": "Back to Solaris",
+    "start": "2026-12-22T04:00:00.000Z",
+    "end": "2027-02-01T04:00:00.000Z",
+    "endNote": "",
+    "image": "/images/wuthering-waves/events/back-to-solaris.png",
+    "description": "Back to Solaris makes its return in Wuthering Waves Version 4.0, allowing you to invite returning players who have not logged in for a long time. See how to join, how to unlock Back to Solaris, the event schedule, and all available rewards here!",
+    "game": "Wuthering Waves",
+    "wikiUrl": ""
+  },
+  {
+    "title": "Sweetdream Tuning",
+    "start": "2026-12-22T04:00:00.000Z",
+    "end": "2027-02-01T04:00:00.000Z",
+    "endNote": "",
+    "image": "/images/wuthering-waves/events/sweetdream-tuning.png",
+    "description": "Sweetdream Tuning will return in Wuthering Waves 4.0 as part of the Cyberpunk Collab rerun. See the Milestone Rewards, mechanics, how to get the required currency for this event, schedules, and whether you should get the wavebands here!",
+    "game": "Wuthering Waves",
+    "wikiUrl": ""
+  },
+  {
     "title": "Gifts of Wilderness",
     "start": "2026-12-22T04:00:00.000Z",
     "end": "2027-02-01T04:00:00.000Z",
+    "endNote": "",
     "image": "/images/wuthering-waves/events/gifts-of-wilderness.co",
     "description": "Gifts of Wilderness is an event in Wuthering Waves 4.0. See how to play, how to unlock Gifts of Wilderness, event schedule, and all available rewards here!",
+    "game": "Wuthering Waves",
+    "wikiUrl": ""
+  },
+  {
+    "title": "New Federation: An Invitation",
+    "start": "2026-12-22T04:00:00.000Z",
+    "end": "2027-02-01T04:00:00.000Z",
+    "endNote": "",
+    "image": "/images/wuthering-waves/events/new-federation--an-invitation.co",
+    "description": "New Federation: An Invitation is an event in Wuthering Waves 4.0. See how to play, how to unlock New Federation: An Invitation, event schedule, and all available rewards here!",
+    "game": "Wuthering Waves",
+    "wikiUrl": ""
+  },
+  {
+    "title": "Behold, New Federation's Tomorrow!",
+    "start": "2026-12-22T04:00:00.000Z",
+    "end": "2027-02-01T04:00:00.000Z",
+    "endNote": "",
+    "image": "/images/wuthering-waves/events/behold--new-federation-s-tomorrow-.co",
+    "description": "Behold, New Federation's Tomorrow! is an event in Wuthering Waves 4.0. See how to play, how to unlock Behold, New Federation's Tomorrow!, event schedule, and all available rewards here!",
+    "game": "Wuthering Waves",
+    "wikiUrl": ""
+  },
+  {
+    "title": "Square Up: Game of Fate",
+    "start": "2026-12-22T04:00:00.000Z",
+    "end": "2027-01-21T04:00:00.000Z",
+    "endNote": "Permanent",
+    "image": "/images/wuthering-waves/events/square-up--game-of-fate.co",
+    "description": "Square Up: Game of Fate is an event in Wuthering Waves 4.0. See how to play, how to unlock Square Up: Game of Fate, event schedule, and all available rewards here!",
+    "game": "Wuthering Waves",
+    "wikiUrl": ""
+  },
+  {
+    "title": "Mechsuit Prime",
+    "start": "2026-12-22T04:00:00.000Z",
+    "end": "2027-01-21T04:00:00.000Z",
+    "endNote": "Permanent",
+    "image": "/images/wuthering-waves/events/mechsuit-prime.co",
+    "description": "Mechsuit Prime is an event in Wuthering Waves 4.0. See how to play, how to unlock Mechsuit Prime, event schedule, and all available rewards here!",
+    "game": "Wuthering Waves",
+    "wikiUrl": ""
+  },
+  {
+    "title": "Buffalo Gold Rush",
+    "start": "2026-12-22T04:00:00.000Z",
+    "end": "2027-01-21T04:00:00.000Z",
+    "endNote": "Permanent",
+    "image": "/images/wuthering-waves/events/buffalo-gold-rush.co",
+    "description": "Buffalo Gold Rush is an event in Wuthering Waves 4.0. See how to play, how to unlock Buffalo Gold Rush, event schedule, and all available rewards here!",
+    "game": "Wuthering Waves",
+    "wikiUrl": ""
+  },
+  {
+    "title": "New Fed, Old Scars",
+    "start": "2026-12-22T04:00:00.000Z",
+    "end": "2027-01-21T04:00:00.000Z",
+    "endNote": "Permanent",
+    "image": "/images/wuthering-waves/events/new-fed--old-scars.co",
+    "description": "New Fed, Old Scars is a photo-collection event located in Sierra Buffalo in Wuthering Waves Version 4.0. See all photo locations for New Fed, Old Scars, the event's schedule and all available rewards here!",
     "game": "Wuthering Waves",
     "wikiUrl": ""
   },
@@ -21,6 +172,7 @@
     "title": "New Federation Encounters",
     "start": "2026-12-12T04:00:00.000Z",
     "end": "2026-12-22T04:00:00.000Z",
+    "endNote": "",
     "image": "/images/wuthering-waves/events/new-federation-encounters.co",
     "description": "New Federation Encounters is the web event made for the release of Wuthering Waves Version 4.0, granting rewards as you wait for the update. See how to join, how to unlock New Federation Encounters, the event schedule, and all available rewards here!",
     "game": "Wuthering Waves",
