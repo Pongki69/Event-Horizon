@@ -76,7 +76,7 @@
     "start": "2026-12-18T02:00:00.000Z",
     "end": "2026-12-27T19:59:00.000Z",
     "image": "/images/genshin-impact/events/a-study-in-divergence.png",
-    "description": "During the event, Travelers will put their observation skills to the test using a specially designed Kamera. Rotate the view and zoom in or out to examine both the 3D Intended and Divergent Scenes from different angles and spot the differences between them.\n\nFind all 7 differences in each stage to complete the challenge and claim the corresponding rewards.\n\nThere are a total of 5 stages and a new stage will be unlocked each day for the first 5 days of the event.",
+    "description": "Event details coming soon.",
     "game": "Genshin Impact"
   },
   {
@@ -84,6 +84,14 @@
     "start": "2026-12-23T02:00:00.000Z",
     "end": "2027-01-15T19:59:00.000Z",
     "image": "/images/genshin-impact/events/stygian-onslaught--frostblade-clash.png",
+    "description": "Event details coming soon.",
+    "game": "Genshin Impact"
+  },
+  {
+    "title": "Winter Funfair Frolic",
+    "start": "2026-12-28T02:00:00.000Z",
+    "end": "2027-01-14T19:59:00.000Z",
+    "image": "/images/genshin-impact/events/winter-funfair-frolic.png",
     "description": "Event details coming soon.",
     "game": "Genshin Impact"
   },
